@@ -2,7 +2,7 @@
 
 The website for the owns-a.link subdomain service.
 
-Register a subdomain at [has-a-space/register](https://github.com/has-a-space/register).
+Register a subdomain at [owns-a-link/register](https://github.com/owns-a-link/register).
 
 ---
 
