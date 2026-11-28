@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Page not found — owns-a.link</title>
+        <meta name="theme-color" content="#f5f4ee" />
+        <link rel="icon" type="image/svg+xml" href="/assets/owns-a-link.svg" />
+        <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+        <link rel="stylesheet" href="/styles/main.css" />
+        <link rel="stylesheet" href="/styles/secondary.css" />
+    </head>
+
+    <body class="secondary-page">
+        <header class="site-header">
+            <a class="brand" href="/" aria-label="owns-a.link home">
+                <img src="/assets/owns-a-link.svg" alt="" width="42" height="42" />
+                <span>owns-a<span class="brand-dot">.</span>link</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="https://docs.owns-a.link">Docs</a>
+                <a class="button button-small" href="https://github.com/has-a-space/register" target="_blank" rel="noopener">Get started <span aria-hidden="true">↗</span></a>
+            </nav>
+        </header>
+        <main class="page-shell">
+            <p class="eyebrow">ERROR / 404</p>
+            <h1>Looks like this link goes nowhere.</h1>
+            <p>The page may have moved, or maybe it never existed. Either way, let’s get you back on track.</p>
+            <a class="button" href="/">Back to the homepage <span aria-hidden="true">↗</span></a>
+        </main>
+        <footer class="site-footer">
+            <a class="brand footer-brand" href="/" aria-label="owns-a.link home">
+                <img src="/assets/owns-a-link.svg" alt="" width="34" height="34" />
+                <span>owns-a<span class="brand-dot">.</span>link</span>
+            </a>
+            <p>Make the web yours. <span>© <span id="year">2026</span> owns-a.link</span></p>
+            <div class="footer-links"><a href="/terms/">Terms</a><a href="https://docs.owns-a.link">Docs</a></div>
+        </footer>
+        <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+    </body>
+</html>

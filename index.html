@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>owns-a.link — Make the web yours.</title>
+        <meta name="description" content="Claim a free owns-a.link subdomain for your next personal project. Your own little corner of the internet starts here." />
+        <meta name="theme-color" content="#f5f4ee" />
+        <link rel="canonical" href="https://owns-a.link/" />
+
+        <meta property="og:url" content="https://owns-a.link/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="owns-a.link — Make the web yours." />
+        <meta property="og:description" content="A free link to call your own." />
+        <meta property="og:image" content="https://owns-a.link/assets/og.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <link rel="icon" type="image/svg+xml" href="/assets/owns-a-link.svg" />
+        <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+        <link rel="stylesheet" href="/styles/main.css" />
+    </head>
+
+    <body>
+        <header class="site-header">
+            <a class="brand" href="/" aria-label="owns-a.link home">
+                <img src="/assets/owns-a-link.svg" alt="" width="42" height="42" />
+                <span>owns-a<span class="brand-dot">.</span>link</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="#how-it-works">How it works</a>
+                <a href="https://docs.owns-a.link">Docs</a>
+                <a href="https://github.com/has-a-space/register" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+                <a class="button button-small" href="https://github.com/has-a-space/register" target="_blank" rel="noopener">Get started <span aria-hidden="true">↗</span></a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero" aria-labelledby="hero-title">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="status-dot"></span> A free link for your next thing</p>
+                    <h1 id="hero-title">Make the web <span>yours.</span></h1>
+                    <p class="hero-description">A tiny home for your big ideas. Claim a free <code>.owns-a.link</code> subdomain for your portfolio, project, or whatever you’re making.</p>
+                    <a class="button" href="#check-availability">Find your link <span aria-hidden="true">↓</span></a>
+                    <p class="hero-note">Open source <span>·</span> Community run <span>·</span> Yours to build on</p>
+                </div>
+                <div class="hero-art" aria-label="Example of a personal owns-a.link address">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="link-card">
+                        <div class="link-card-top"><span class="window-dots"><i></i><i></i><i></i></span><span>YOUR NEW HOME</span></div>
+                        <div class="link-card-content">
+                            <img src="/assets/owns-a-link.svg" alt="" width="58" height="58" />
+                            <p><strong>yourname</strong><span>.owns-a.link</span></p>
+                            <span class="card-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <div class="link-card-bottom"><span>ONE GOOD LINK.</span><span>INFINITE POSSIBILITIES.</span></div>
+                    </div>
+                    <span class="orbit-label label-top">YOUR NAME, YOUR URL</span>
+                    <span class="orbit-label label-bottom">MADE FOR THE OPEN WEB</span>
+                </div>
+            </section>
+
+            <section class="availability section-panel" id="check-availability" aria-labelledby="availability-title">
+                <div class="section-heading">
+                    <p class="eyebrow">01 / START HERE</p>
+                    <h2 id="availability-title">Find your corner.</h2>
+                    <p>Type a name to see if it’s ready for you.</p>
+                </div>
+                <label class="sr-only" for="search-domain">Check a subdomain name</label>
+                <div class="search-box">
+                    <span class="search-prefix" aria-hidden="true">https://</span>
+                    <input id="search-domain" type="text" aria-label="Subdomain to check" placeholder="yourname" autocomplete="off" autocapitalize="none" spellcheck="false" disabled />
+                    <span class="search-suffix" aria-hidden="true">.owns-a.link</span>
+                    <span class="search-mark" aria-hidden="true">↵</span>
+                </div>
+                <p class="search-hint">Just the name, no dots or spaces. We’ll check as you type.</p>
+
+                <div class="search-results" aria-live="polite" aria-atomic="true">
+                    <div id="result-card" class="hidden result-card">
+                        <img id="user-avatar" class="user-avatar" alt="" draggable="false" />
+                        <p>This link belongs to <a id="user-gh" target="_blank" rel="noopener"><span id="user-gh-name"></span><span aria-hidden="true"> ↗</span></a>.</p>
+                    </div>
+                    <p id="result-none" class="hidden result-message result-available"><span class="result-indicator" aria-hidden="true">✓</span><span>It’s available! <a href="https://github.com/has-a-space/register" target="_blank" rel="noopener">See how to claim it <span aria-hidden="true">↗</span></a>.</span></p>
+                    <p id="result-error" class="hidden result-message result-error"><span class="result-indicator" aria-hidden="true">!</span><span>We couldn’t check that just now. Give it another try in a moment.</span></p>
+                    <p id="result-reserved" class="hidden result-message result-error"><span class="result-indicator" aria-hidden="true">!</span><span>That name isn’t available. Try another one.</span></p>
+                </div>
+            </section>
+
+            <section class="how section-panel" id="how-it-works" aria-labelledby="how-title">
+                <div class="section-heading">
+                    <p class="eyebrow">02 / YOUR LINK, YOUR WAY</p>
+                    <h2 id="how-title">Three steps to your own little corner.</h2>
+                </div>
+                <div class="steps">
+                    <article class="step">
+                        <span class="step-number">01</span>
+                        <h3>Pick your name</h3>
+                        <p>Find a subdomain that feels like you. A name, a project, a little bit of both.</p>
+                    </article>
+                    <article class="step">
+                        <span class="step-number">02</span>
+                        <h3>Tell us where it goes</h3>
+                        <p>Add a small DNS file to GitHub. Our <a href="https://docs.owns-a.link/quickstart">quickstart guide</a> walks you through it.</p>
+                    </article>
+                    <article class="step">
+                        <span class="step-number">03</span>
+                        <h3>Make it yours</h3>
+                        <p>Point your link at a site, a project, or wherever your next idea takes you.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="closing-banner">
+                <div>
+                    <p class="eyebrow">THE INTERNET IS BETTER WITH YOU IN IT</p>
+                    <h2>Go make something<br />worth linking to.</h2>
+                </div>
+                <a class="button button-light" href="https://github.com/has-a-space/register" target="_blank" rel="noopener">Get your owns-a.link <span aria-hidden="true">↗</span></a>
+                <span class="banner-mark" aria-hidden="true">↗</span>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <a class="brand footer-brand" href="/" aria-label="owns-a.link home">
+                <img src="/assets/owns-a-link.svg" alt="" width="34" height="34" />
+                <span>owns-a<span class="brand-dot">.</span>link</span>
+            </a>
+            <p>Make the web yours. <span>Built by <a href="https://github.com/LyrexoNet">Lyrexo</a> · © <span id="year">2026</span> owns-a.link</span></p>
+            <div class="footer-links">
+                <a href="/terms/">Terms</a>
+                <a href="https://docs.owns-a.link">Docs</a>
+                <a href="https://github.com/has-a-space/register" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/has-a-space/register/issues/new?title=Report+abuse" target="_blank" rel="noopener">Report abuse</a>
+            </div>
+        </footer>
+
+        <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+        <script src="/scripts/subdomain-availability.js"></script>
+    </body>
+</html>
